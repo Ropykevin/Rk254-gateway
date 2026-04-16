@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Success</title>
+</head>
+<body>
+    <img src="{{ url_for('static', filename='images/success.png') }}" alt="Payment Success">
+    <h2>Payment Success</h2>
+    <p>Transaction ID: {{ transaction_id }}</p>
+    <p>Amount: {{ amount }}</p>
+    <p>Currency: {{ currency }}</p>
+    <p>Payment Method: {{ payment_method }}</p>
+    <p>Payment Status: {{ payment_status }}</p>
+    <p>Payment Date: {{ payment_date }}</p>
+    <p>Payment Time: {{ payment_time }}</p>
+    <p>Payment Gateway: {{ payment_gateway }}</p>
+    <p>Your payment has been successful. Thank you for your purchase.</p>
+    <a href="/">Go to Home</a>
+</body>
+</html>
